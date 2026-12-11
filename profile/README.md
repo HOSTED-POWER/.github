@@ -6,7 +6,7 @@
 
 Managed European cloud for Magento, Shopware, Odoo and SaaS, built on our own platform, [TurboStack](https://www.hosted-power.com/en/platform/turbostack-features).
 
-[Website](https://www.hosted-power.com) · [TurboStack docs](https://docs.turbostack.app) · [LinkedIn](https://www.linkedin.com/company/hosted-power/) · [hello@hosted-power.com](mailto:hello@hosted-power.com)
+[Website](https://www.hosted-power.com) · [TurboStack docs](https://docs.turbostack.app) · [Hugging Face](https://huggingface.co/HostedPower) · [LinkedIn](https://www.linkedin.com/company/hosted-power/) · [hello@hosted-power.com](mailto:hello@hosted-power.com)
 
 </div>
 
@@ -42,6 +42,20 @@ When two critical PHP vulnerabilities leaked in October 2026, we built and shipp
 - Covered by Cybernews, Dutch IT Channel, IT-Connect (FR) and Born's Tech and Windows World (DE)
 
 > Update PHP first. The extension is a bridge for the servers that can't, yet.
+
+---
+
+### 🤗 Private LLMs, tuned in Europe
+
+We run open-weight models on our own NVIDIA RTX PRO 6000 Blackwell GPUs and qualify them down to the fan curve: Qwen4-35B-A3B at a verified 1M-token context, up to 2,890 tokens/s on a single 96 GB card, 1,152/1,152 integrity checks passed.
+
+Our first release on Hugging Face: **[Qwen4-35B-A3B NVFP4, language-optimized v3.2](https://huggingface.co/HostedPower/RadixArk-Qwen4-35B-A3B-NVFP4-Language-Optimized-v3.2)**. RadixArk's NVFP4 checkpoint with LPFchan's multilingual output-head fix merged in, to curb unwanted language mixing:
+
+- Deterministic merge, recomputed independently and matched exactly; every other tensor byte-identical to the pinned base
+- 772 serving requests and 309K output tokens with zero errors, OOMs or restarts
+- Full provenance and SHA-256 hashes in the repository
+
+[huggingface.co/HostedPower](https://huggingface.co/HostedPower) · [Qwen4 at 1M context, right down to the GPU fan](https://www.hosted-power.com/en/blog/private-llm-hosting-europe-qwen4-1m-context-right-down-gpu-fan)
 
 ---
 
